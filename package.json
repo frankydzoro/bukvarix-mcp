@@ -1,0 +1,25 @@
+{
+  "name": "bukvarix-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Bukvarix API — keyword research & domain analysis (Yandex/Google)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Petr Grishechkin <frankydzoro@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankydzoro/bukvarix-mcp.git"
+  },
+  "homepage": "https://github.com/frankydzoro/bukvarix-mcp#readme",
+  "keywords": ["mcp", "bukvarix", "seo", "keywords", "yandex", "model-context-protocol"],
+  "bin": {
+    "bukvarix-mcp": "./src/index.js"
+  },
+  "files": ["src/", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.0"
+  }
+}
